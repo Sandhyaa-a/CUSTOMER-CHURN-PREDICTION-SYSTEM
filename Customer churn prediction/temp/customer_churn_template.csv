@@ -1,0 +1,4 @@
+credit_score,country,gender,age,tenure,balance,products_number,credit_card,active_member,estimated_salary
+650,France,Male,42,3,50000.0,2,1,1,60000.0
+700,Germany,Female,28,5,120000.0,1,0,1,85000.0
+580,Spain,Male,55,1,0.0,3,1,0,110000.0
